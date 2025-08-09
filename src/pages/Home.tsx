@@ -1,9 +1,5 @@
 const Home = () => {
-  return (
-    <div className="flex justify-center items-center h-screen">
-      <h1>Hello World</h1>
-    </div>
-  );
+  return <div className="flex justify-center items-center h-screen"></div>;
 };
 
 export default Home;
